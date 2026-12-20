@@ -84,9 +84,57 @@
 # a = int(input("enter a no."))
 # print(display_numbers(a))
 #12
-
-
-
-
-
+# def calculate_sum(n):
+#     count = 0 
+#     for i in range (1,n+1):
+#         count = count + i 
+#     return count
+# a = int(input("enter a no."))
+# print(calculate_sum(a))
+#13
+# def multiplication_table(n):
+#     multi = 1 
+#     for i in range (1,n+1):
+#         multi = multi*i
+#     return multi
+# a = int(input("enter a no."))
+# print(multiplication_table(a))
+#14
+# def count_characters(n):
+#     count = 0 
+#     for i in range (len(n)):
+#         count = count + 1
+#     return count 
+# a = input("enter strings")
+# print(count_characters(a))
+#15
+# def total_expenses(n):
+#     total = 0 
+#     for i in n:
+#         total = total + i 
+#     return total
+# a = [int(x) for x in input("enter the expenses").split()]
+# print(total_expenses(a))
+#16
+# def analyze_numbers (n):
+#     for i in n :
+#         if i<0:
+#             print ("negative")
+#         elif i == 0 :
+#             print ("zero")    
+#         else:
+#             print ("positive")
+# a = [int(x) for x in input("enter  no.").split()]
+# (analyze_numbers(a))
+#17
+# def student_result(n):
+#     for i in n :
+#         if i>=75:
+#             print("distinction")
+#         elif i >= 35 :
+#             print("pass")
+#         else:
+#             print("fail")
+# a =[ int(x)for x in input("enter yoyr marks").split()]
+# student_result(a)
 
